@@ -1,9 +1,9 @@
 // Google Ads Conversion Tracking - Sentosa Harico Divaam Kiwale
-// IMPORTANT: 2 separate conversion actions for Harico Divaam in Google Ads - paste their labels below
+// DIV_WhatsApp_Click + DIV_Call_Click - Harico Divaam own conversion actions (account 556-906-7041)
 // (kept separate from other projects so reporting stays clean)
 var AW_ID = 'AW-18582289500';
-var CONV_WHATSAPP = 'REPLACE_DIVAAM_WHATSAPP_LABEL'; // every wa.me button + both forms
-var CONV_CALL     = 'REPLACE_DIVAAM_CALL_LABEL';     // every tel: button (floating call + sticky bar)
+var CONV_WHATSAPP = 'WPIzCK6_0sMdENz43JxF'; // every wa.me button + both forms
+var CONV_CALL     = 'ACdJCLG_0sMdENz43JxF';     // every tel: button (floating call + sticky bar)
 function trackConv(label) {
   if (typeof gtag !== 'function' || !label || label.indexOf('REPLACE_') === 0) return;
   gtag('event', 'conversion', { 'send_to': AW_ID + '/' + label });
